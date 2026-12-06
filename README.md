@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/assets/thrm-poster-light.png" alt="THRM" width="960">
+<img src="docs/assets/thrm-poster-light-ru.jpg" alt="THRM" width="960">
 
 # THRM
 
